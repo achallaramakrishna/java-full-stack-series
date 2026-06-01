@@ -1,0 +1,27 @@
+# Eclipse workspace metadata
+.metadata/
+
+# Java compiled files
+*.class
+bin/
+target/
+build/
+
+# Maven / Gradle
+.gradle/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large video files - do not push recordings
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Temporary files
+*.tmp
